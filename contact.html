@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Elite Eats</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ELITE <span>EATS</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li>
+                <a href="cart.html">
+                    <i class="fas fa-shopping-cart"></i> Cart 
+                    <span id="cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="contact-header">
+        <h1>Get In <span>Touch</span></h1>
+        <p>Have a question or want to book a table? We're here to help!</p>
+    </section>
+
+    <section class="contact-container">
+        <div class="contact-grid">
+            
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>123 Foodie Street, Gourmet City, India</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <p>+91 98765 43210</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>info@eliteeats.com</p>
+                </div>
+                <div class="opening-hours">
+                    <h3>Opening Hours</h3>
+                    <p>Mon - Fri: 11:00 AM - 11:00 PM</p>
+                    <p>Sat - Sun: 10:00 AM - 12:00 AM</p>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="input-group">
+                        <input type="text" id="userName" placeholder="Your Name">
+                        <small class="error-msg" id="nameError"></small>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="userEmail" placeholder="Your Email">
+                        <small class="error-msg" id="emailError"></small>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="userPhone" placeholder="Phone Number (10 Digits)">
+                        <small class="error-msg" id="phoneError"></small>
+                    </div>
+                    <div class="input-group">
+                        <textarea rows="5" id="userMessage" placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Elite Eats Restaurant. Designed with ❤️ by Allen Alosiyas</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

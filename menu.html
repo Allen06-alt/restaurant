@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Elite Eats</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ELITE <span>EATS</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html" class="active">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>
+                <a href="cart.html">
+                    <i class="fas fa-shopping-cart"></i> Cart 
+                    <span id="cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="menu-header">
+        <h1>Our Exquisite <span>Menu</span></h1>
+        <p>Explore the flavors of the world in one place.</p>
+        
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="menuSearch" placeholder="Search your favorite food...">
+        </div>
+    </section>
+
+    <section class="menu-container">
+        
+        <h2 class="category-title">Starters</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1541529086526-db283c563270?auto=format&fit=crop&w=400&q=80" alt="Appetizer">
+                <h3>Crispy Spring Rolls</h3>
+                <p>Vegetables wrapped in a crispy shell with chili sauce.</p>
+                <span class="price">₹180</span>
+                <button class="order-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80" alt="Appetizer">
+                <h3>Garlic Prawns</h3>
+                <p>Juicy prawns tossed in butter and fresh garlic.</p>
+                <span class="price">₹350</span>
+                <button class="order-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <h2 class="category-title">Main Course</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://cdn.freepixel.com/preview/free-photos-top-view-of-delicious-chicken-biryani-in-white-plate-the-dish-appears-to-be-a-flavorful-indian-meal-preview-1004178786.jpg" alt="Main Course">
+                <h3>Classic Chicken Biryani</h3>
+                <p>Authentic spices with long grain basmati rice.</p>
+                <span class="price">₹280</span>
+                <button class="order-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=400&q=80" alt="Main Course">
+                <h3>Paneer Tikka Masala</h3>
+                <p>Grilled paneer in a rich creamy tomato gravy.</p>
+                <span class="price">₹220</span>
+                <button class="order-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <h2 class="category-title">Desserts</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=400&q=80" alt="Dessert">
+                <h3>Chocolate Brownie</h3>
+                <p>Warm brownie topped with vanilla ice cream.</p>
+                <span class="price">₹150</span>
+                <button class="order-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=400&q=80" alt="Dessert">
+                <h3>Fruit Salad</h3>
+                <p>Fresh seasonal fruits with a hint of honey.</p>
+                <span class="price">₹120</span>
+                <button class="order-btn">Add to Cart</button>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Elite Eats Restaurant. Designed with ❤️ by Allen Alosiyas</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
